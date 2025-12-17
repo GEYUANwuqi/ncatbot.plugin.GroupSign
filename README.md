@@ -4,7 +4,7 @@
 [![Author](https://img.shields.io/badge/author-物起-green.svg)](https://github.com/GEYUANwuqi)
 [![NcatBot](https://img.shields.io/badge/NcatBot-github-orange.svg)](https://github.com/liyihao1110/ncatbot)
 [![Forum](https://img.shields.io/badge/NcatBot-论坛-red.svg)](https://www.ityzs.com/)
-<!--- [![访问量统计](https://visitor-badge.laobi.icu/badge?page_id=GEYUANwuqi.ncatbot.plugin.GroupSign)](https://github.com/GEYUANwuqi/ncatbot.plugin.GroupSign) --->
+[![访问量统计](https://visitor-badge.laobi.icu/badge?page_id=GEYUANwuqi.ncatbot.plugin.GroupSign)](https://github.com/GEYUANwuqi/ncatbot.plugin.GroupSign)
 
 一个用于 NcatBot 的自动群打卡插件，支持每日定时在指定 QQ 群进行自动打卡。
 
